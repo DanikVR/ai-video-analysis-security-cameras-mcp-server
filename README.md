@@ -12,7 +12,7 @@ Ask your IP cameras and NVR questions in plain words. The AI looks at the pictur
 
 </div>
 
-A real warehouse in CamDialog: 12 cameras from two recorders on one screen. These are ordinary cameras that were installed long before.
+A real warehouse in CamDialog: 12 cameras on one screen, most of them from two recorders. These are ordinary cameras that were installed long before.
 
 ## What you can ask
 
