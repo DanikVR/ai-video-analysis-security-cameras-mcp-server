@@ -1,0 +1,12 @@
+# CamDialog
+> AI video analysis for security cameras that are already installed. A hosted MCP server connects IP cameras and NVR recorders (RTSP, ONVIF) to Claude and ChatGPT: ask what is happening, search recordings, give cameras lasting tasks, count stock.
+
+- Website: https://camdialog.com/en/ai-video-analysis
+- MCP endpoint: https://camdialog.com/mcp
+- Demo access: https://camdialog.com/en/start?t=ai
+- Connect: docs/connect.md
+- Tools: docs/tools.md
+- Prompts: docs/prompts.md
+- Camera check and RTSP paths: docs/cameras.md
+
+CamDialog is software. It does not sell or install cameras, does not recognise faces and is not an alarm system.

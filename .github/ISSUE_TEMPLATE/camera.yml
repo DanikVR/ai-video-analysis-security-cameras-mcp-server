@@ -1,0 +1,10 @@
+name: My camera does not connect
+description: Tell us the brand and model. Never post passwords or public addresses.
+body:
+  - type: input
+    id: model
+    attributes: { label: Brand and model }
+    validations: { required: true }
+  - type: textarea
+    id: out
+    attributes: { label: What rtsp-check.mjs prints, description: Remove the address and the password first }
