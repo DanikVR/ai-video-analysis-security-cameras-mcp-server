@@ -4,9 +4,9 @@
 
 Ask your IP cameras and NVR questions in plain words. The AI looks at the picture and answers with a photo. No new cameras, no new server.
 
-[**Get started**](https://camdialog.com/en/start?t=ai) · [What it does](https://camdialog.com/en/ai-video-analysis) · [Connect Claude or ChatGPT](docs/connect.md) · [Prompts](docs/prompts.md) · [MCP tools](docs/tools.md)
+[**Try for free**](https://camdialog.com/en/start?t=ai) · [What it does](https://camdialog.com/en/ai-video-analysis) · [Connect Claude or ChatGPT](docs/connect.md) · [Prompts](docs/prompts.md) · [MCP tools](docs/tools.md)
 
-**English** · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
+**English** · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Čeština](README.cs.md) · [Nederlands](README.nl.md) · [العربية](README.ar.md) · [Русский](README.ru.md)
 
 <a href="https://camdialog.com/en/ai-video-analysis"><img src="media/live-cameras.webp" alt="CamDialog: IP cameras and NVR recorders on one screen for AI video analysis" width="820"></a>
 
@@ -71,7 +71,7 @@ This page shows only a part. For companies that already have cameras we also:
 
 We make the software. We do not sell or install cameras.
 
-[**See it on your own cameras →**](https://camdialog.com/en/start?t=ai) Leave an email, write to us in WhatsApp or Telegram, and we will open demo access after a short chat.
+[**Try it for free on your own cameras →**](https://camdialog.com/en/start?t=ai) No card required. Enter your email and connect your cameras straight away.
 
 ## Questions
 

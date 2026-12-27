@@ -1,10 +1,12 @@
-# ИИ-анализ видео с ваших камер: MCP-сервер для Claude и ChatGPT
+# ИИ-анализ видео с камер, которые уже стоят: MCP-сервер для Claude и ChatGPT
 
-[English](README.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · **Русский**
+[English](README.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Čeština](README.cs.md) · [Nederlands](README.nl.md) · [العربية](README.ar.md) · **Русский**
 
 Камеры и регистратор уже стоят? Спросите их обычными словами. ИИ смотрит изображение и отвечает со снимком. Менять камеры обычно не нужно.
 
-[**Начать**](https://camdialog.com/ru/start?t=ai) · [Что умеет программа](https://camdialog.com/ru/analiz-video-s-kamer-ii) · [Склад](https://camdialog.com/ru/analiz-video-sklad) · [Производство](https://camdialog.com/ru/analiz-video-proizvodstvo) · [Магазин](https://camdialog.com/ru/analiz-video-magazin)
+[**Пробовать бесплатно**](https://camdialog.com/ru/start?t=ai) · [Что умеет программа](https://camdialog.com/ru/analiz-video-s-kamer-ii) · [Склад](https://camdialog.com/ru/analiz-video-sklad) · [Производство](https://camdialog.com/ru/analiz-video-proizvodstvo) · [Магазин](https://camdialog.com/ru/analiz-video-magazin)
+
+Карта не требуется. Укажите почту и сразу подключайте свои камеры.
 
 <img src="media/task-on-the-picture.webp" alt="ИИ-анализ видео с камер: место обведено на картинке, поручение написано обычными словами" width="820">
 

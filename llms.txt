@@ -3,7 +3,7 @@
 
 - Website: https://camdialog.com/en/ai-video-analysis
 - MCP endpoint: https://camdialog.com/mcp
-- Demo access: https://camdialog.com/en/start?t=ai
+- Try for free, no card required: https://camdialog.com/en/start?t=ai
 - Connect: docs/connect.md
 - Tools: docs/tools.md
 - Prompts: docs/prompts.md

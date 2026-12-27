@@ -1,10 +1,12 @@
 # Analiza obrazu z kamer przez AI: serwer MCP dla Claude i ChatGPT
 
-[English](README.md) · **Polski** · [Deutsch](README.de.md) · [Русский](README.ru.md)
+[English](README.md) · **Polski** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Čeština](README.cs.md) · [Nederlands](README.nl.md) · [العربية](README.ar.md) · [Русский](README.ru.md)
 
 Masz już kamery i rejestrator? Zapytaj je zwykłymi słowami. AI ogląda obraz i odpowiada ze zdjęciem. Kamer nie trzeba wymieniać.
 
-[**Zacznij**](https://camdialog.com/pl/start?t=ai) · [Co potrafi program](https://camdialog.com/pl/analiza-obrazu-z-kamer-ai) · [Magazyn](https://camdialog.com/pl/analiza-obrazu-magazyn) · [Produkcja](https://camdialog.com/pl/analiza-obrazu-produkcja) · [Sklep](https://camdialog.com/pl/analiza-obrazu-sklep)
+[**Wypróbuj za darmo**](https://camdialog.com/pl/start?t=ai) · [Co potrafi program](https://camdialog.com/pl/analiza-obrazu-z-kamer-ai) · [Magazyn](https://camdialog.com/pl/analiza-obrazu-magazyn) · [Produkcja](https://camdialog.com/pl/analiza-obrazu-produkcja) · [Sklep](https://camdialog.com/pl/analiza-obrazu-sklep)
+
+Bez karty. Podaj e-mail i od razu podłącz swoje kamery.
 
 <img src="media/task-on-the-picture.webp" alt="Analiza obrazu z kamer AI: zaznaczone miejsce i zadanie zapisane zwykłymi słowami" width="820">
 
